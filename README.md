@@ -1,8 +1,8 @@
 # CleverChips
 
-[Play CleverChips](https://whynomial-stack.github.io/CleverChips/) · [Download the classroom packet](CleverChips-Classroom.pdf) · [Download the site files](CleverChips-site.zip)
+[Play CleverChips](https://whynomial.github.io/CleverChips/) · [Download the classroom packet](CleverChips-Classroom.pdf) · [Download the site files](CleverChips-site.zip)
 
-Whynomial’s chip design playground introduces digital logic, memory, timing and routing through six short games. Start with [Sprout Switch](https://whynomial-stack.github.io/CleverChips/#play/sprout-switch/1) or try [Quick Match](https://whynomial-stack.github.io/CleverChips/#match) with a partner on one device.
+Whynomial’s chip design playground introduces digital logic, memory, timing and routing through six short games. Start with [Sprout Switch](https://whynomial.github.io/CleverChips/#play/sprout-switch/1) or try [Quick Match](https://whynomial.github.io/CleverChips/#match) with a partner on one device.
 
 | Collection | Games | Concepts |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ Solve 18 original levels and explore 54 remixes. The browser saves progress loca
 
 ## Classroom use
 
-[For educators](https://whynomial-stack.github.io/CleverChips/#educators) includes a 15-minute lesson, teacher guides, player rules and a feedback activity. The 14-page PDF includes printable sheets and answer keys.
+[For educators](https://whynomial.github.io/CleverChips/#educators) includes a 15-minute lesson, teacher guides, player rules and a feedback activity. The 14-page PDF includes printable sheets and answer keys.
 
 ## Run locally
 
